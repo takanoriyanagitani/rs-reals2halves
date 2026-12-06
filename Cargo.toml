@@ -3,7 +3,14 @@ name = "rs-reals2halves"
 version = "0.1.0"
 edition = "2024"
 
+description = "Convert little-endian f32 reals to f16/bf16"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-reals2halves"
+documentation = "https://docs.rs/rs-reals2halves/latest"
+keywords = ["f16", "bf16", "half", "float", "convert"]
+
 exclude = [
+  "reals2halves.wasm",
 ]
 
 [lints.rust]
